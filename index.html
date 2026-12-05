@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shorts Stickman Uploader</title>
+  <meta name="description" content="A personal tool that uploads the owner's own videos to the owner's own YouTube channel.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <nav>
+    <a href="index.html" aria-current="page">Home</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms of Service</a>
+  </nav>
+
+  <h1>Shorts Stickman Uploader</h1>
+  <p class="meta">A personal automation tool. Not a public service.</p>
+
+  <p>
+    Shorts Stickman Uploader is a small private tool run by one person, the owner of a single
+    YouTube channel. It makes short animated videos (stick figures comparing 100%, 50% and 20% effort
+    on self-improvement topics) and uploads them to <strong>the owner's own YouTube channel</strong>.
+  </p>
+
+  <div class="card">
+    <h2 style="margin-top:0">How it works</h2>
+    <ol>
+      <li>A scheduled job on GitHub Actions picks the next pre-written script.</li>
+      <li>It creates the narration audio and renders the video with Remotion.</li>
+      <li>It uploads the finished video to the owner's YouTube channel with the YouTube Data API.</li>
+      <li>It records the video ID, title and date in the owner's private repository so no video is uploaded twice.</li>
+    </ol>
+  </div>
+
+  <div class="note">
+    <strong>Who can use it:</strong> only the channel owner. There is no sign-up, no public login and no
+    other users. The tool never accesses anyone else's Google account.
+  </div>
+
+  <h2>Policies</h2>
+  <ul>
+    <li><a href="privacy.html">Privacy Policy</a>: what Google data is accessed, where the token is stored, and how to revoke access.</li>
+    <li><a href="terms.html">Terms of Service</a>: the rules for using this tool.</li>
+  </ul>
+
+  <h2>Ringkasan (Bahasa Indonesia)</h2>
+  <p>
+    Alat pribadi milik satu orang untuk mengunggah video buatannya sendiri ke channel YouTube miliknya sendiri.
+    Tidak ada pengguna lain dan tidak ada pendaftaran publik.
+  </p>
+
+  <footer>
+    Questions: open an issue at
+    <a href="https://github.com/nathanaelgeoviann/shorts-stickman-info/issues">github.com/nathanaelgeoviann/shorts-stickman-info/issues</a>.
+  </footer>
+</main>
+</body>
+</html>
